@@ -1,0 +1,7 @@
+transformers
+datasets
+pandas
+openpyxl
+torch
+numpy
+matplotlib
